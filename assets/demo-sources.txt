@@ -1,0 +1,13 @@
+Simulation:
+  Rendered from the local reBot_RS_Sim project model:
+  rebotarm_mujoco_rs/models/rs_grasp_scene.xml
+  Project: https://github.com/Seeed-Projects/reBot_RS_Sim
+  Reproduction script: scripts/render-simulation-demo.py
+  Eight-second kinematic joint-motion preview. Does not demonstrate physical grasp validation.
+
+Real robot:
+  https://files.seeedstudio.com/wiki/robotics/projects/rebot_arm/visual_grasp/grasp_rs.gif
+  Source tutorial: https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/
+  Original 7.2-second recording retained in full; reduced resolution and palette for README loading.
+
+Both GIFs: 560 x 350, 10 FPS, looping. Independently recorded/rendered demonstrations, not a synchronized sim-to-real experiment.

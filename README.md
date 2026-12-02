@@ -11,6 +11,33 @@
 
 </div>
 
+## 从仿真到真机
+
+<table>
+  <tr>
+    <th width="50%">SIMULATION · 仿真</th>
+    <th width="50%">REAL ROBOT · 真机</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://seeed-projects.github.io/reBot_RS_Sim/">
+        <img src="assets/demo-simulation.gif" width="100%" alt="基于 reBot RS 项目模型渲染的 MuJoCo 关节运动预览" />
+      </a>
+      <p><strong>MuJoCo · 关节运动预览</strong></p>
+      <a href="https://seeed-projects.github.io/reBot_RS_Sim/">打开交互仿真 ↗</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/">
+        <img src="assets/demo-real-grasp.gif" width="100%" alt="Seeed Studio reBot B601-RS 教程中的视觉识别与真机抓取演示" />
+      </a>
+      <p><strong>视觉识别 · 真机抓取</strong></p>
+      <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/">查看抓取教程 ↗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>独立演示片段，非同一动作的同步复现。真机素材来自 Seeed Studio reBot 教程。</sub></p>
+
 ## 技术工具箱
 
 <div align="center">
