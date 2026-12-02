@@ -11,3 +11,9 @@ Real robot:
   Original 7.2-second recording retained in full; reduced resolution and palette for README loading.
 
 Both GIFs: 560 x 350, 10 FPS, looping. Independently recorded/rendered demonstrations, not a synchronized sim-to-real experiment.
+
+Optimized README variants:
+  demo-simulation-lite.webp and demo-real-grasp-lite.webp
+  Animated WebP, 480 x 340 including a 40 px identifying label, 8 FPS, infinite loop.
+  Full original footage is retained; frame-rate conversion may extend the last frame by up to one frame interval.
+  Reproduction: scripts/optimize-profile-media.py

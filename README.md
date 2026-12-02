@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/profile-banner-animated.svg" width="100%" alt="Yang-Ci · Robotics / AI — 循环打字自我介绍与 reBot 机械臂" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile-v3.svg" />
+  <img src="assets/profile-banner-animated-v3.svg" width="100%" alt="Yang-Ci · Robotics / AI — 循环打字自我介绍与 reBot 机械臂" />
+</picture>
 
 **专注机器人与 AI 应用开发，让想法从仿真走向真实世界。**
 
@@ -13,28 +16,19 @@
 
 ## 从仿真到真机
 
-<table>
-  <tr>
-    <th width="50%">SIMULATION · 仿真</th>
-    <th width="50%">REAL ROBOT · 真机</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://seeed-projects.github.io/reBot_RS_Sim/">
-        <img src="assets/demo-simulation.gif" width="100%" alt="基于 reBot RS 项目模型渲染的 MuJoCo 关节运动预览" />
-      </a>
-      <p><strong>MuJoCo · 关节运动预览</strong></p>
-      <a href="https://seeed-projects.github.io/reBot_RS_Sim/">打开交互仿真 ↗</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/">
-        <img src="assets/demo-real-grasp.gif" width="100%" alt="Seeed Studio reBot B601-RS 教程中的视觉识别与真机抓取演示" />
-      </a>
-      <p><strong>视觉识别 · 真机抓取</strong></p>
-      <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/">查看抓取教程 ↗</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://seeed-projects.github.io/reBot_RS_Sim/" title="MuJoCo 关节运动预览 · 打开交互仿真">
+    <img src="assets/demo-simulation-lite.webp" width="400" alt="仿真：基于 reBot RS 项目模型渲染的 MuJoCo 关节运动预览" />
+  </a>
+  <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/" title="视觉识别与真机抓取 · 查看教程">
+    <img src="assets/demo-real-grasp-lite.webp" width="400" alt="真机：Seeed Studio reBot B601-RS 教程中的视觉识别与抓取演示" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://seeed-projects.github.io/reBot_RS_Sim/">打开交互仿真 ↗</a> ·
+  <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/">查看真机抓取教程 ↗</a>
+</p>
 
 <p align="center"><sub>独立演示片段，非同一动作的同步复现。真机素材来自 Seeed Studio reBot 教程。</sub></p>
 

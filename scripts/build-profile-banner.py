@@ -1,4 +1,4 @@
-"""Build the self-contained animated header from the unchanged product banner."""
+"""Build the self-contained animated header from the optimized product banner."""
 from pathlib import Path
 import base64
 import html
@@ -6,7 +6,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-image = base64.b64encode((ROOT / 'assets/profile-banner-v2.png').read_bytes()).decode()
+image = base64.b64encode((ROOT / 'assets/profile-banner-background.webp').read_bytes()).decode()
 lines = ['你好，我是 Yang-Ci', '机器人与 AI 应用开发者', 'ROS 2 · MuJoCo · 机械臂', '让机器理解并改变世界']
 animations = []
 for index, line in enumerate(lines):
@@ -31,7 +31,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" view
 <title id="title">Yang-Ci · Robotics / AI</title>
 <desc id="description">循环打字介绍：你好，我是 Yang-Ci；机器人与 AI 应用开发者；ROS 2、MuJoCo、机械臂；让机器理解并改变世界。右侧为 reBot 机械臂。</desc>
 <defs><linearGradient id="cover" gradientUnits="userSpaceOnUse" x1="980" x2="1180"><stop stop-color="#071116"/><stop offset="1" stop-color="#071116" stop-opacity="0"/></linearGradient></defs>
-<image width="2172" height="724" href="data:image/png;base64,{image}"/>
+<image width="2172" height="724" href="data:image/webp;base64,{image}"/>
 <rect width="1180" height="724" fill="url(#cover)"/>
 <text x="130" y="174" fill="#58d5e8" font-family="monospace" font-size="38" letter-spacing="6">ROBOTICS / AI</text>
 <text x="120" y="361" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="180" font-weight="700" letter-spacing="-7">Yang-Ci</text>
@@ -40,6 +40,24 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" view
 </svg>
 '''
 ET.fromstring(svg)
-output = ROOT / 'assets/profile-banner-animated.svg'
+output = ROOT / 'assets/profile-banner-animated-v3.svg'
 output.write_text(svg)
 print(f'Built {output.name}: {len(svg):,} characters, {len(lines)} animated introductions')
+
+# A portrait layout keeps the name, introduction and robot readable on phones.
+mobile = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1180" viewBox="0 0 1180 1180" role="img" aria-labelledby="title description">
+<title id="title">Yang-Ci · Robotics / AI</title>
+<desc id="description">手机版：上方为 Yang-Ci 的循环打字介绍，下方为 reBot 机械臂图片。</desc>
+<rect width="1180" height="1180" fill="#071116"/>
+<image x="-1030" y="460" width="2172" height="724" href="data:image/webp;base64,{image}"/>
+<g transform="translate(0 -50) scale(.92)">
+<text x="130" y="174" fill="#58d5e8" font-family="monospace" font-size="38" letter-spacing="6">ROBOTICS / AI</text>
+<text x="120" y="361" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="180" font-weight="700" letter-spacing="-7">Yang-Ci</text>
+{''.join(animations)}
+</g>
+</svg>
+'''
+ET.fromstring(mobile)
+mobile_output = ROOT / 'assets/profile-banner-mobile-v3.svg'
+mobile_output.write_text(mobile)
+print(f'Built {mobile_output.name}: {len(mobile):,} characters')
