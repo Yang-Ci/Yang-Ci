@@ -66,6 +66,21 @@
   <img src="assets/robotics-signal-flow-light.svg" width="100%" alt="机器人开发链路示意：感知、规划、控制、执行；动态光点展示信号流向" />
 </picture>
 
+## 星舰工程日志
+
+<p align="center"><sub>最近公开工程活动 · 每小时同步 · UTC+8</sub></p>
+
+<a href="https://github.com/Yang-Ci?tab=overview" title="查看完整 GitHub 公开活动">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-mobile-dark.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-light.svg" width="100%" alt="Yang-Ci 星舰工程日志：最近公开 GitHub 提交与 PR 活动，每小时更新" />
+  </picture>
+</a>
+
+<p align="center"><a href="https://github.com/Yang-Ci?tab=overview">查看完整 GitHub 活动 ↗</a></p>
+
 ## GitHub 数据
 
 <div align="center">
@@ -93,5 +108,21 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/output/snake.svg" />
   <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/output/snake.svg" width="100%" alt="contribution snake" />
 </picture>
+
+## 深空通讯站
+
+<a href="https://github.com/Yang-Ci" title="打开 Yang-Ci 的公开 GitHub 主页">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/comms-station-mobile-dark.svg" />
+    <source media="(max-width: 600px)" srcset="assets/comms-station-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/comms-station-dark.svg" />
+    <img src="assets/comms-station-light.svg" width="100%" alt="深空通讯站：关注 Yang-Ci，探索机器人与 AI 开源项目" />
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://github.com/Yang-Ci">Follow Yang-Ci ↗</a> ·
+  <a href="https://github.com/Yang-Ci?tab=repositories">探索开源仓库 ↗</a>
+</p>
 
 <p align="center"><sub>Code a little. Build something real. · <a href="https://github.com/Seeed-Projects/reBot-DevArm">reBot Arm</a></sub></p>
