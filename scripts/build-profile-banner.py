@@ -24,9 +24,9 @@ for index, line in enumerate(lines):
     values = ';'.join(f'{width:.1f}' for _, width in frames)
     cursor = ';'.join(f'{130 + width:.1f}' for _, width in frames)
     active = ';'.join(f'{time:.6f}' for time in (0, (start+.35)/24, (start+5.4)/24, (start+5.5)/24, 1))
-    animations.append(f'''<defs><clipPath id="line-{index}"><rect x="130" y="420" width="0" height="80"><animate attributeName="width" values="{values}" keyTimes="{times}" calcMode="discrete" dur="24s" repeatCount="indefinite"/></rect></clipPath></defs>
+    animations.append(f'''<g opacity="{1 if index == 0 else 0}"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{active}" calcMode="discrete" dur="24s" repeatCount="indefinite"/><defs><clipPath id="line-{index}"><rect x="130" y="420" width="0" height="80"><animate attributeName="width" values="{values}" keyTimes="{times}" calcMode="discrete" dur="24s" repeatCount="indefinite"/></rect></clipPath></defs>
 <text x="130" y="476" fill="#58d5e8" font-family="monospace, sans-serif" font-size="44" textLength="{widths[-1]:.1f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#line-{index})">{html.escape(line)}</text>
-<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{active}" calcMode="discrete" dur="24s" repeatCount="indefinite"/><rect x="130" y="431" width="4" height="53" fill="#c7d746"><animate attributeName="x" values="{cursor}" keyTimes="{times}" calcMode="discrete" dur="24s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>''')
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{active}" calcMode="discrete" dur="24s" repeatCount="indefinite"/><rect x="130" y="431" width="4" height="53" fill="#c7d746"><animate attributeName="x" values="{cursor}" keyTimes="{times}" calcMode="discrete" dur="24s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g></g>''')
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title description">
 <title id="title">Yang-Ci · Robotics / AI</title>
 <desc id="description">循环打字介绍：你好，我是 Yang-Ci；机器人与 AI 应用开发者；ROS 2、MuJoCo、机械臂；让机器理解并改变世界。右侧为 reBot 机械臂。</desc>
