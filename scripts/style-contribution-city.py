@@ -91,5 +91,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory',type=Path)
     arguments=parser.parse_args()
-    for filename in ['city.svg','city-dark.svg']:
+    for filename in ['city-animated.svg','city-animated-dark.svg']:
         style_city(arguments.directory/filename)

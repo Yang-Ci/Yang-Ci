@@ -63,9 +63,9 @@
 <p align="center"><sub>每一次提交，点亮一座城。</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city.svg" />
-  <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated.svg" />
+  <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
 </picture>
 
 ## 贡献贪吃蛇

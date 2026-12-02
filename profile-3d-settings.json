@@ -1,7 +1,7 @@
 [
   {
     "type": "normal",
-    "fileName": "city.svg",
+    "fileName": "city-animated.svg",
     "backgroundColor": "#ffffff",
     "foregroundColor": "#24292f",
     "strongColor": "#6b7f14",
@@ -18,7 +18,7 @@
   },
   {
     "type": "normal",
-    "fileName": "city-dark.svg",
+    "fileName": "city-animated-dark.svg",
     "backgroundColor": "#0b1220",
     "foregroundColor": "#c9d1d9",
     "strongColor": "#c7d746",

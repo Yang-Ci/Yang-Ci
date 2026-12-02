@@ -34,8 +34,8 @@ jobs:
         run: python3 scripts/style-contribution-city.py profile-3d-contrib
       - name: Verify generated images
         run: |
-          test -s profile-3d-contrib/city.svg
-          test -s profile-3d-contrib/city-dark.svg
+          test -s profile-3d-contrib/city-animated.svg
+          test -s profile-3d-contrib/city-animated-dark.svg
       - name: Publish contribution cities
         uses: crazy-max/ghaction-github-pages@v4
         with:
