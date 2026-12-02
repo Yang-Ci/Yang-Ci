@@ -32,18 +32,6 @@
 
 <p align="center"><sub>独立演示片段，非同一动作的同步复现。真机素材来自 Seeed Studio reBot 教程。</sub></p>
 
-## 技术工具箱
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cts%2Cpytorch%2Ctensorflow%2Creact%2Cnodejs%2Clinux%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cts%2Cpytorch%2Ctensorflow%2Creact%2Cnodejs%2Clinux%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=light&perline=6" />
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,pytorch,tensorflow,react,nodejs,linux,docker,git,github,vscode&theme=dark&perline=6" width="360" alt="Python, C++, TypeScript, PyTorch, TensorFlow, React, Node.js, Linux, Docker, Git, GitHub, VS Code" />
-</picture>
-
-</div>
-
 ## GitHub 数据
 
 <div align="center">
