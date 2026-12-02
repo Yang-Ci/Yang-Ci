@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/profile-3d.yml
       - profile-3d-settings.json
+      - scripts/style-contribution-city.py
 
 concurrency:
   group: contribution-city
@@ -29,6 +30,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: profile-3d-settings.json
+      - name: Add looping growth and night lights
+        run: python3 scripts/style-contribution-city.py profile-3d-contrib
       - name: Verify generated images
         run: |
           test -s profile-3d-contrib/city.svg
