@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner-v2.png" width="100%" alt="Yang-Ci · Robotics / AI — reBot 机械臂主题横幅，From simulation to the real world." />
+<img src="assets/profile-banner-animated.svg" width="100%" alt="Yang-Ci · Robotics / AI — 循环打字自我介绍与 reBot 机械臂" />
 
 **专注机器人与 AI 应用开发，让想法从仿真走向真实世界。**
 
