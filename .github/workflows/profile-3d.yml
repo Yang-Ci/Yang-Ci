@@ -1,0 +1,42 @@
+name: Update 3D contribution city
+
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-3d.yml
+      - profile-3d-settings.json
+
+concurrency:
+  group: contribution-city
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate light and dark 3D contribution cities
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: profile-3d-settings.json
+      - name: Verify generated images
+        run: |
+          test -s profile-3d-contrib/city.svg
+          test -s profile-3d-contrib/city-dark.svg
+      - name: Publish contribution cities
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: profile-3d
+          build_dir: profile-3d-contrib
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

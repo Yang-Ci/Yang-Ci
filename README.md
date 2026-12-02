@@ -31,6 +31,16 @@
 
 </div>
 
+## 3D 贡献城市
+
+<p align="center"><sub>把每一天的贡献，积成一座城市。</sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city.svg" />
+  <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city.svg" width="100%" alt="Yang-Ci 的 3D 贡献城市，每天根据真实 GitHub 贡献自动更新" />
+</picture>
+
 ## 贡献贪吃蛇
 
 <p align="center"><sub>每一次提交，都是下一步的能量。</sub></p>
