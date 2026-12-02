@@ -14,6 +14,31 @@
 
 </div>
 
+## 机器人任务舱
+
+<p align="center"><sub>演示与教程入口</sub></p>
+
+<p align="center">
+  <a href="https://seeed-projects.github.io/reBot_RS_Sim/" title="数字孪生：打开 MuJoCo 交互仿真">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mission-simulation-dark.svg" />
+      <img src="assets/mission-simulation-light.svg" width="260" alt="数字孪生：打开 MuJoCo 交互仿真" />
+    </picture>
+  </a>
+  <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/" title="视觉抓取：查看真机抓取教程">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mission-vision-dark.svg" />
+      <img src="assets/mission-vision-light.svg" width="260" alt="视觉抓取：查看真机抓取教程" />
+    </picture>
+  </a>
+  <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_bimanual/" title="双臂协作：查看 LeRobot 遥操作与学习教程">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mission-bimanual-dark.svg" />
+      <img src="assets/mission-bimanual-light.svg" width="260" alt="双臂协作：查看 LeRobot 遥操作与学习教程" />
+    </picture>
+  </a>
+</p>
+
 ## 从仿真到真机
 
 <p align="center">
@@ -31,6 +56,15 @@
 </p>
 
 <p align="center"><sub>独立演示片段，非同一动作的同步复现。真机素材来自 Seeed Studio reBot 教程。</sub></p>
+
+## 机器人核心 · 能力矩阵
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/robotics-signal-flow-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-dark.svg" />
+  <img src="assets/robotics-signal-flow-light.svg" width="100%" alt="机器人开发链路示意：感知、规划、控制、执行；动态光点展示信号流向" />
+</picture>
 
 ## GitHub 数据
 
