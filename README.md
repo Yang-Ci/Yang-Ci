@@ -72,10 +72,10 @@
 
 <a href="https://github.com/Yang-Ci?tab=overview" title="查看完整 GitHub 公开活动">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-mobile-dark.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-mobile-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/engineering-log/engineering-log-light.svg" width="100%" alt="Yang-Ci 星舰工程日志：最近公开 GitHub 提交与 PR 活动，每小时更新" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/refs/heads/engineering-log/engineering-log-mobile-dark.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/refs/heads/engineering-log/engineering-log-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/refs/heads/engineering-log/engineering-log-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/refs/heads/engineering-log/engineering-log-light.svg" width="100%" alt="Yang-Ci 星舰工程日志：最近公开 GitHub 提交与 PR 活动，每小时更新" />
   </picture>
 </a>
 
