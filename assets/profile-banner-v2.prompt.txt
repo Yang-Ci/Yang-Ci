@@ -1,0 +1,11 @@
+Generated with the built-in image_gen tool.
+Reference: assets/rebot-arm.webp, sourced from https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/RS5_56.webp
+
+Use case: compositing.
+Asset type: one finished, ultra-wide GitHub profile README banner, approximately 3:1 landscape (1800 by 600 composition).
+Input image 1: supporting product image of the user's actual reBot B601 arm. Preserve its recognizable physical design: brushed silver triangular plate links, black cylindrical joint motors, lime-yellow protective details, parallel jaw gripper, and base. Use the arm from this image as a realistic photographic subject, not a simplified drawing or generic industrial robot.
+Primary request: combine the user's name and this actual arm into ONE cohesive premium robotics developer banner, replacing a visibly split table layout.
+Composition: left 52 percent for editorial typography and generous breathing room, right 48 percent for the arm. Scale and recompose the arm so the full recognizable silhouette, gripper, and base fit gracefully on the right, without overlapping the text. Natural three-quarter view. All elements within a safe margin of 6 percent.
+Background: seamless charcoal navy (#0d1117) with a very restrained cool teal studio glow behind the arm; subtle floor contact shadow, no visible vertical divider, no cards, no border, no grid overlay, no UI panels. Clean matte editorial design with dimensional photographic hardware.
+Text, exactly: small top label "ROBOTICS / AI"; large main name "Yang-Ci" in clean bold white sans-serif; underneath in smaller subdued light gray "From simulation to the real world."; bottom-left small restrained lettering "ROS 2   /   MuJoCo   /   Embodied AI". All spelling exact and highly legible. Main name is the focal point on the left. Accent color cool cyan (#58d5e8); keep the arm's original lime-yellow details.
+Remove the oversized 'reBot' lettering from the reference background. No extra text, no invented logos, no cartoon, no wireframe robot, no neon cyberpunk clutter, no mockup browser frame, no rounded container. Deliver the actual finished wide banner.
