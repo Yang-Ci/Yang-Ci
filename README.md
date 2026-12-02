@@ -109,20 +109,4 @@
   <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/output/snake.svg" width="100%" alt="contribution snake" />
 </picture>
 
-## 深空通讯站
-
-<a href="https://github.com/Yang-Ci" title="打开 Yang-Ci 的公开 GitHub 主页">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/comms-station-mobile-dark.svg" />
-    <source media="(max-width: 600px)" srcset="assets/comms-station-mobile-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/comms-station-dark.svg" />
-    <img src="assets/comms-station-light.svg" width="100%" alt="深空通讯站：关注 Yang-Ci，探索机器人与 AI 开源项目" />
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://github.com/Yang-Ci">Follow Yang-Ci ↗</a> ·
-  <a href="https://github.com/Yang-Ci?tab=repositories">探索开源仓库 ↗</a>
-</p>
-
 <p align="center"><sub>Code a little. Build something real. · <a href="https://github.com/Seeed-Projects/reBot-DevArm">reBot Arm</a></sub></p>
