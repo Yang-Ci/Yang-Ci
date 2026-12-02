@@ -12,9 +12,9 @@ def add(parent, name, **attributes): return ET.SubElement(parent, tag(name), att
 
 def style_city(path):
     root = ET.parse(path).getroot()
-    if root.get('data-city-style') == 'nightlife-v1': return
+    if root.get('data-city-style') == 'holographic-v2': return
     dark = path.stem.endswith('-dark')
-    root.set('data-city-style', 'nightlife-v1')
+    root.set('data-city-style', 'holographic-v2')
     root.set('role', 'img')
     root.set('aria-label', 'Yang-Ci 3D contribution city with looping building growth and flowing lights')
     groups = root.findall(tag('g'))
@@ -48,6 +48,19 @@ def style_city(path):
         for element in parent.iter():
             for child in list(element):
                 if child.tag in (tag('animate'),tag('animateTransform')): element.remove(child)
+    # A decorative scanner sits behind the real radar data.
+    sweep = ET.Element(tag('g'), {'data-decoration':'radar-sweep'})
+    radar.insert(0, sweep)
+    cyan = '#58d5e8' if dark else '#087e98'
+    add(sweep,'circle',r='168',fill='none',stroke=cyan,opacity='.18',**{'stroke-width':'1','stroke-dasharray':'3 8'})
+    rotor = add(sweep,'g')
+    add(rotor,'path',d='M0 0L0 -162A162 162 0 0 1 140.3 -81Z',fill=cyan,opacity='.08')
+    add(rotor,'path',d='M0 0V-162',fill='none',stroke=cyan,opacity='.4',**{'stroke-width':'1.5'})
+    add(rotor,'circle',cx='0',cy='-162',r='3',fill=cyan,opacity='.8')
+    add(rotor,'animateTransform',attributeName='transform',type='rotate',**{'from':'0','to':'360','dur':'12s','repeatCount':'indefinite'})
+    background.set('stroke',cyan)
+    background.set('stroke-opacity','.22')
+    background.set('stroke-width','1')
     for index, building in enumerate(list(city)):
         animations = list(building.iter(tag('animate'))) + list(building.iter(tag('animateTransform')))
         for animation in animations:
@@ -91,5 +104,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory',type=Path)
     arguments=parser.parse_args()
-    for filename in ['city-animated.svg','city-animated-dark.svg']:
+    for filename in ['city-hud.svg','city-hud-dark.svg']:
         style_city(arguments.directory/filename)

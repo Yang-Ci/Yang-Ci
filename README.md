@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile-v3.svg" />
-  <img src="assets/profile-banner-animated-v3.svg" width="100%" alt="Yang-Ci · Robotics / AI — 循环打字自我介绍与 reBot 机械臂" />
+  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile-hud-v4.svg" />
+  <img src="assets/profile-banner-hud-v4.svg" width="100%" alt="Yang-Ci · Robotics / AI — 循环打字自我介绍与 reBot 机械臂" />
 </picture>
 
 **专注机器人与 AI 应用开发，让想法从仿真走向真实世界。**
@@ -45,9 +45,9 @@
 <p align="center"><sub>每一次提交，点亮一座城。</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated.svg" />
-  <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-animated.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-hud-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-hud.svg" />
+  <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-hud.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
 </picture>
 
 ## 贡献贪吃蛇

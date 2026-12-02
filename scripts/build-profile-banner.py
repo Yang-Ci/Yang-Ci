@@ -2,12 +2,43 @@
 from pathlib import Path
 import base64
 import html
+import math
 import unicodedata
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 image = base64.b64encode((ROOT / 'assets/profile-banner-background.webp').read_bytes()).decode()
 lines = ['你好，我是 Yang-Ci', '机器人与 AI 应用开发者', 'ROS 2 · MuJoCo · 机械臂', '让机器理解并改变世界']
+def hud(width, height, center, radius, panel):
+    """Lightweight SVG decoration; labels do not imply a live robot connection."""
+    cx, cy = center
+    x, y, panel_width, panel_height = panel
+    ticks = []
+    for i in range(36):
+        angle = i * math.pi / 18
+        inner = radius - (12 if i % 3 == 0 else 6)
+        ticks.append(f'<path d="M{cx+inner*math.cos(angle):.1f} {cy+inner*math.sin(angle):.1f}L{cx+radius*math.cos(angle):.1f} {cy+radius*math.sin(angle):.1f}"/>')
+    return f'''<defs>
+<clipPath id="hud-panel"><rect x="{x}" y="{y}" width="{panel_width}" height="{panel_height}"/></clipPath>
+<linearGradient id="hud-beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#58d5e8" stop-opacity="0"/><stop offset="1" stop-color="#58d5e8" stop-opacity=".13"/></linearGradient>
+</defs>
+<g fill="none" stroke="#58d5e8" stroke-width="2" opacity=".5">
+<path d="M28 90V28H90M{width-90} 28H{width-28}V90M28 {height-90}V{height-28}H90M{width-90} {height-28}H{width-28}V{height-90}"/>
+</g>
+<g fill="none" stroke="#58d5e8" stroke-width="1" opacity=".3">{''.join(ticks)}</g>
+<g fill="none" stroke="#58d5e8" stroke-width="2" opacity=".23">
+<circle cx="{cx}" cy="{cy}" r="{radius-22}" stroke-dasharray="90 45 12 45"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="48s" repeatCount="indefinite"/></circle>
+<circle cx="{cx}" cy="{cy}" r="{radius-35}" stroke-dasharray="2 24"/>
+</g>
+<g clip-path="url(#hud-panel)">
+<rect x="{x}" y="{y}" width="{panel_width}" height="90" fill="url(#hud-beam)"><animate attributeName="y" values="{y-100};{y+panel_height}" dur="9s" repeatCount="indefinite"/></rect>
+<path d="M{x} {y+90}h{panel_width}" fill="none" stroke="#58d5e8" stroke-width="1.4" opacity=".32"><animateTransform attributeName="transform" type="translate" values="0 -190;0 {panel_height-90}" dur="9s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#7ba9b7" font-family="monospace" font-size="18" letter-spacing="3">
+<text x="62" y="54">YANG-CI / ROBOTICS INTERFACE</text>
+<text x="{width-62}" y="{height-48}" text-anchor="end">SIM &lt;-&gt; REAL</text>
+</g>'''
+
 animations = []
 for index, line in enumerate(lines):
     start = index * 6
@@ -37,10 +68,11 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" view
 <text x="120" y="361" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="180" font-weight="700" letter-spacing="-7">Yang-Ci</text>
 {''.join(animations)}
 <text x="130" y="603" fill="#a6b3be" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="34">ROS 2   /   MuJoCo   /   Embodied AI</text>
+{hud(2172, 724, (1660, 350), 310, (1120, 45, 980, 620))}
 </svg>
 '''
 ET.fromstring(svg)
-output = ROOT / 'assets/profile-banner-animated-v3.svg'
+output = ROOT / 'assets/profile-banner-hud-v4.svg'
 output.write_text(svg)
 print(f'Built {output.name}: {len(svg):,} characters, {len(lines)} animated introductions')
 
@@ -55,9 +87,10 @@ mobile = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1180" 
 <text x="120" y="361" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="180" font-weight="700" letter-spacing="-7">Yang-Ci</text>
 {''.join(animations)}
 </g>
+{hud(1180, 1180, (590, 835), 300, (50, 475, 1080, 660))}
 </svg>
 '''
 ET.fromstring(mobile)
-mobile_output = ROOT / 'assets/profile-banner-mobile-v3.svg'
+mobile_output = ROOT / 'assets/profile-banner-mobile-hud-v4.svg'
 mobile_output.write_text(mobile)
 print(f'Built {mobile_output.name}: {len(mobile):,} characters')
