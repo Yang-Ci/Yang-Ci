@@ -17,3 +17,8 @@ Optimized README variants:
   Animated WebP, 480 x 340 including a 40 px identifying label, 8 FPS, infinite loop.
   Full original footage is retained; frame-rate conversion may extend the last frame by up to one frame interval.
   Reproduction: scripts/optimize-profile-media.py
+
+Lab-style variants:
+  demo-simulation-lab.webp and demo-real-grasp-lab.webp
+  Same original footage, 480 x 368 including matching lab-style title and navigation bars, 8 FPS, infinite loop.
+  Reproduction: scripts/style-demo-panels.py

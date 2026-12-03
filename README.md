@@ -14,14 +14,14 @@
 
 </div>
 
-## 从仿真到真机
+## 01 · 从仿真到真机
 
 <p align="center">
   <a href="https://seeed-projects.github.io/reBot_RS_Sim/" title="MuJoCo 关节运动预览 · 打开交互仿真">
-    <img src="assets/demo-simulation-lite.webp" width="400" alt="仿真：基于 reBot RS 项目模型渲染的 MuJoCo 关节运动预览" />
+    <img src="assets/demo-simulation-lab.webp" width="400" alt="仿真：基于 reBot RS 项目模型渲染的 MuJoCo 关节运动预览" />
   </a>
   <a href="https://wiki.seeedstudio.com/rebot_arm_b601_rs_grasping_demo/" title="视觉识别与真机抓取 · 查看教程">
-    <img src="assets/demo-real-grasp-lite.webp" width="400" alt="真机：Seeed Studio reBot B601-RS 教程中的视觉识别与抓取演示" />
+    <img src="assets/demo-real-grasp-lab.webp" width="400" alt="真机：Seeed Studio reBot B601-RS 教程中的视觉识别与抓取演示" />
   </a>
 </p>
 
@@ -32,16 +32,16 @@
 
 <p align="center"><sub>独立演示片段，非同一动作的同步复现。真机素材来自 Seeed Studio reBot 教程。</sub></p>
 
-## 机器人核心 · 能力矩阵
+## 02 · 机器人核心 · 能力矩阵
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-mobile-dark.svg" />
-  <source media="(max-width: 600px)" srcset="assets/robotics-signal-flow-mobile-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-dark.svg" />
-  <img src="assets/robotics-signal-flow-light.svg" width="100%" alt="机器人开发链路示意：感知、规划、控制、执行；动态光点展示信号流向" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-lab-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/robotics-signal-flow-lab-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robotics-signal-flow-lab-dark.svg" />
+  <img src="assets/robotics-signal-flow-lab-light.svg" width="100%" alt="机器人开发链路示意：感知、规划、控制、执行；动态光点展示信号流向" />
 </picture>
 
-## 星舰工程日志
+## 03 · 星舰工程日志
 
 <p align="center"><sub>最近公开工程活动 · 每小时同步 · UTC+8</sub></p>
 
@@ -56,7 +56,7 @@
 
 <p align="center"><a href="https://github.com/Yang-Ci?tab=overview">查看完整 GitHub 活动 ↗</a></p>
 
-## GitHub 数据
+## 04 · GitHub 数据
 
 <div align="center">
 
@@ -64,7 +64,7 @@
 
 </div>
 
-## 3D 贡献城市
+## 05 · 3D 贡献城市
 
 <p align="center"><sub>每一次提交，点亮一座城。</sub></p>
 
@@ -74,7 +74,7 @@
   <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-hud.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
 </picture>
 
-## 贡献贪吃蛇
+## 06 · 贡献贪吃蛇
 
 <p align="center"><sub>每一次提交，都是下一步的能量。</sub></p>
 
