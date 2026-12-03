@@ -1,0 +1,43 @@
+{
+  "username": "Yang-Ci",
+  "source": "GitHub public events",
+  "updated_at": "2026-12-04T02:49:42.215675+08:00",
+  "records": [
+    {
+      "event_id": "29021969414",
+      "created_at": "2026-12-03T03:12:56Z",
+      "type": "PUSH",
+      "title": "Remove the standalone browser MuJoCo demo",
+      "repository": "Yang-Ci/ReBot_Arm_DigitalTwin_RS",
+      "reference": "f1b95a6",
+      "url": "https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_RS/commit/f1b95a6d748a403bd4a5f447d4a925f1789b083e"
+    },
+    {
+      "event_id": "29020727964",
+      "created_at": "2026-12-03T02:57:17Z",
+      "type": "PUSH",
+      "title": "Bundle the K19 Python client with the web console",
+      "repository": "Yang-Ci/ReBot_Arm_DigitalTwin_RS",
+      "reference": "6ed5e34",
+      "url": "https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_RS/commit/6ed5e347485b240141bdb85a8b86971c27fb098d"
+    },
+    {
+      "event_id": "22080964363",
+      "created_at": "2026-12-03T02:44:01Z",
+      "type": "OPENED",
+      "title": "perf(robotics): make homepage cards interactive before hydration",
+      "repository": "Seeed-Studio/wiki-documents",
+      "reference": "PR #6183",
+      "url": "https://github.com/Seeed-Studio/wiki-documents/pull/6183"
+    },
+    {
+      "event_id": "21976095369",
+      "created_at": "2026-12-02T08:13:36Z",
+      "type": "MERGED",
+      "title": "perf(robotics): optimize homepage images with WebP",
+      "repository": "Seeed-Studio/wiki-documents",
+      "reference": "PR #6172",
+      "url": "https://github.com/Seeed-Studio/wiki-documents/pull/6172"
+    }
+  ]
+}
