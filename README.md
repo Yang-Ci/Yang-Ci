@@ -14,7 +14,7 @@
 
 </div>
 
-## 04 · GitHub 数据
+## 01 · GitHub 数据
 
 <div align="center">
 
@@ -22,7 +22,7 @@
 
 </div>
 
-## 05 · 3D 贡献城市
+## 02 · 3D 贡献城市
 
 <p align="center"><sub>每一次提交，点亮一座城。</sub></p>
 
@@ -32,7 +32,7 @@
   <img src="https://raw.githubusercontent.com/Yang-Ci/Yang-Ci/profile-3d/city-hud.svg" width="100%" alt="Yang-Ci 的动态 3D 贡献城市：建筑循环生长、窗灯呼吸与流光，每日自动更新" />
 </picture>
 
-## 06 · 贡献贪吃蛇
+## 03 · 贡献贪吃蛇
 
 <p align="center"><sub>每一次提交，都是下一步的能量。</sub></p>
 
